@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="InspiraPlayApp.Views.CategoriasPage"
+             Title="Categorias">
+
+    <Grid RowDefinitions="Auto,*" Padding="10">
+        
+        <!-- Header e Botões -->
+        <StackLayout Grid.Row="0" Spacing="10">
+            <Label Text="Gerenciar Categorias"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+            
+            <Button Text="Carregar Categorias"
+                    Command="{Binding CarregarCategoriasCommand}"
+                    BackgroundColor="#FF9800"
+                    TextColor="White"
+                    CornerRadius="5" />
+            
+            <!-- Status -->
+            <Label Text="{Binding MensagemStatus}"
+                   FontSize="14"
+                   TextColor="Gray"
+                   HorizontalOptions="Center" />
+            
+            <!-- Loading Indicator -->
+            <ActivityIndicator IsVisible="{Binding IsLoading}"
+                              IsRunning="{Binding IsLoading}"
+                              Color="#FF9800" />
+        </StackLayout>
+
+        <!-- Content -->
+        <ScrollView Grid.Row="1">
+            <StackLayout Spacing="15">
+
+                <!-- Formulário -->
+                <Frame BackgroundColor="#FFF3E0" CornerRadius="10" Padding="15">
+                    <StackLayout Spacing="10">
+                        <Label Text="Adicionar/Editar Categoria"
+                               FontSize="18"
+                               FontAttributes="Bold" />
+                        
+                        <Entry Text="{Binding NovaCategoria.Descricao}"
+                               Placeholder="Descrição da categoria"
+                               BackgroundColor="White" />
+                        
+                        <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                            <Button Grid.Column="0"
+                                    Text="Salvar"
+                                    Command="{Binding SalvarCategoriaCommand}"
+                                    BackgroundColor="#4CAF50"
+                                    TextColor="White"
+                                    CornerRadius="5" />
+                            
+                            <Button Grid.Column="1"
+                                    Text="Limpar"
+                                    Command="{Binding LimparFormularioCommand}"
+                                    BackgroundColor="#FF9800"
+                                    TextColor="White"
+                                    CornerRadius="5" />
+                        </Grid>
+                    </StackLayout>
+                </Frame>
+
+                <!-- Busca -->
+                <Frame BackgroundColor="#E8F5E8" CornerRadius="10" Padding="15">
+                    <StackLayout Spacing="10">
+                        <Label Text="Buscar Categoria"
+                               FontSize="16"
+                               FontAttributes="Bold" />
+                        
+                        <Grid ColumnDefinitions="*,Auto">
+                            <Entry x:Name="BuscaEntry"
+                                   Grid.Column="0"
+                                   Placeholder="Digite para buscar..."
+                                   BackgroundColor="White" />
+                            
+                            <Button Grid.Column="1"
+                                    Text="🔍"
+                                    Command="{Binding BuscarPorDescricaoCommand}"
+                                    CommandParameter="{Binding Source={x:Reference BuscaEntry}, Path=Text}"
+                                    BackgroundColor="#4CAF50"
+                                    TextColor="White"
+                                    WidthRequest="50"
+                                    CornerRadius="5" />
+                        </Grid>
+                    </StackLayout>
+                </Frame>
+
+                <!-- Lista de Categorias -->
+                <Label Text="Lista de Categorias"
+                       FontSize="18"
+                       FontAttributes="Bold" />
+
+                <CollectionView ItemsSource="{Binding Categorias}" BackgroundColor="White">
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate>
+                            <Frame Margin="0,5" CornerRadius="8" BackgroundColor="#FAFAFA">
+                                <Grid RowDefinitions="Auto,Auto" ColumnDefinitions="*,Auto,Auto" Padding="10">
+                                    
+                                    <Label Grid.Row="0" Grid.Column="0"
+                                           Text="{Binding Descricao}"
+                                           FontSize="16"
+                                           FontAttributes="Bold" />
+                                    
+                                    <Label Grid.Row="1" Grid.Column="0"
+                                           Text="{Binding Id, StringFormat='ID: {0}'}"
+                                           FontSize="12"
+                                           TextColor="LightGray" />
+
+                                    <Button Grid.Row="0" Grid.Column="1" Grid.RowSpan="2"
+                                            Text="✏️"
+                                            Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.EditarCategoriaCommand}"
+                                            CommandParameter="{Binding}"
+                                            BackgroundColor="#FF9800"
+                                            TextColor="White"
+                                            WidthRequest="40"
+                                            HeightRequest="40"
+                                            CornerRadius="20"
+                                            Margin="5,0" />
+
+                                    <Button Grid.Row="0" Grid.Column="2" Grid.RowSpan="2"
+                                            Text="🗑️"
+                                            Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.ExcluirCategoriaCommand}"
+                                            CommandParameter="{Binding}"
+                                            BackgroundColor="#F44336"
+                                            TextColor="White"
+                                            WidthRequest="40"
+                                            HeightRequest="40"
+                                            CornerRadius="20"
+                                            Margin="5,0" />
+
+                                </Grid>
+                            </Frame>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+
+            </StackLayout>
+        </ScrollView>
+
+    </Grid>
+
+</ContentPage>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="InspiraPlayApp.Views.ConteudosPage"
+             Title="Conteúdos">
+
+    <ScrollView Padding="20">
+        <StackLayout Spacing="20">
+            <Label Text="Gerenciar Conteúdos"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+            
+            <Label Text="🚧 Em Desenvolvimento 🚧"
+                   FontSize="18"
+                   TextColor="Orange"
+                   HorizontalOptions="Center" />
+            
+            <Label Text="Esta página permitirá gerenciar conteúdos do sistema incluindo:"
+                   FontSize="14"
+                   TextColor="Gray" />
+            
+            <StackLayout Spacing="5" Margin="20,0">
+                <Label Text="• Criar novos conteúdos" FontSize="12" />
+                <Label Text="• Editar conteúdos existentes" FontSize="12" />
+                <Label Text="• Visualizar lista de conteúdos" FontSize="12" />
+                <Label Text="• Excluir conteúdos" FontSize="12" />
+                <Label Text="• Associar a categorias e criadores" FontSize="12" />
+            </StackLayout>
+        </StackLayout>
+    </ScrollView>
+
+</ContentPage>
