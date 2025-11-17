@@ -1,0 +1,181 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>InspiraPlayApp</name>
+    </assembly>
+    <members>
+        <member name="T:InspiraPlayApp.ViewModels.CategoriaViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:InspiraPlayApp.ViewModels.CategoriaViewModel.Categorias">
+            <inheritdoc cref="F:InspiraPlayApp.ViewModels.CategoriaViewModel.categorias"/>
+        </member>
+        <member name="P:InspiraPlayApp.ViewModels.CategoriaViewModel.CategoriaSelecionada">
+            <inheritdoc cref="F:InspiraPlayApp.ViewModels.CategoriaViewModel.categoriaSelecionada"/>
+        </member>
+        <member name="P:InspiraPlayApp.ViewModels.CategoriaViewModel.NovaCategoria">
+            <inheritdoc cref="F:InspiraPlayApp.ViewModels.CategoriaViewModel.novaCategoria"/>
+        </member>
+        <member name="P:InspiraPlayApp.ViewModels.CategoriaViewModel.IsLoading">
+            <inheritdoc cref="F:InspiraPlayApp.ViewModels.CategoriaViewModel.isLoading"/>
+        </member>
+        <member name="P:InspiraPlayApp.ViewModels.CategoriaViewModel.MensagemStatus">
+            <inheritdoc cref="F:InspiraPlayApp.ViewModels.CategoriaViewModel.mensagemStatus"/>
+        </member>
+        <member name="F:InspiraPlayApp.ViewModels.CategoriaViewModel.carregarCategoriasCommand">
+            <summary>The backing field for <see cref="P:InspiraPlayApp.ViewModels.CategoriaViewModel.CarregarCategoriasCommand"/>.</summary>
+        </member>
+        <member name="P:InspiraPlayApp.ViewModels.CategoriaViewModel.CarregarCategoriasCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:InspiraPlayApp.ViewModels.CategoriaViewModel.CarregarCategorias"/>.</summary>
+        </member>
+        <member name="F:InspiraPlayApp.ViewModels.CategoriaViewModel.salvarCategoriaCommand">
+            <summary>The backing field for <see cref="P:InspiraPlayApp.ViewModels.CategoriaViewModel.SalvarCategoriaCommand"/>.</summary>
+        </member>
+        <member name="P:InspiraPlayApp.ViewModels.CategoriaViewModel.SalvarCategoriaCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:InspiraPlayApp.ViewModels.CategoriaViewModel.SalvarCategoria"/>.</summary>
+        </member>
+        <member name="F:InspiraPlayApp.ViewModels.CategoriaViewModel.excluirCategoriaCommand">
+            <summary>The backing field for <see cref="P:InspiraPlayApp.ViewModels.CategoriaViewModel.ExcluirCategoriaCommand"/>.</summary>
+        </member>
+        <member name="P:InspiraPlayApp.ViewModels.CategoriaViewModel.ExcluirCategoriaCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand`1"/> instance wrapping <see cref="M:InspiraPlayApp.ViewModels.CategoriaViewModel.ExcluirCategoria(InspiraPlayApp.Models.Categoria)"/>.</summary>
+        </member>
+        <member name="F:InspiraPlayApp.ViewModels.CategoriaViewModel.editarCategoriaCommand">
+            <summary>The backing field for <see cref="P:InspiraPlayApp.ViewModels.CategoriaViewModel.EditarCategoriaCommand"/>.</summary>
+        </member>
+        <member name="P:InspiraPlayApp.ViewModels.CategoriaViewModel.EditarCategoriaCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand`1"/> instance wrapping <see cref="M:InspiraPlayApp.ViewModels.CategoriaViewModel.EditarCategoria(InspiraPlayApp.Models.Categoria)"/>.</summary>
+        </member>
+        <member name="F:InspiraPlayApp.ViewModels.CategoriaViewModel.limparFormularioCommand">
+            <summary>The backing field for <see cref="P:InspiraPlayApp.ViewModels.CategoriaViewModel.LimparFormularioCommand"/>.</summary>
+        </member>
+        <member name="P:InspiraPlayApp.ViewModels.CategoriaViewModel.LimparFormularioCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:InspiraPlayApp.ViewModels.CategoriaViewModel.LimparFormulario"/>.</summary>
+        </member>
+        <member name="F:InspiraPlayApp.ViewModels.CategoriaViewModel.buscarPorDescricaoCommand">
+            <summary>The backing field for <see cref="P:InspiraPlayApp.ViewModels.CategoriaViewModel.BuscarPorDescricaoCommand"/>.</summary>
+        </member>
+        <member name="P:InspiraPlayApp.ViewModels.CategoriaViewModel.BuscarPorDescricaoCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand`1"/> instance wrapping <see cref="M:InspiraPlayApp.ViewModels.CategoriaViewModel.BuscarPorDescricao(System.String)"/>.</summary>
+        </member>
+        <member name="T:InspiraPlayApp.ViewModels.UsuarioViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:InspiraPlayApp.ViewModels.UsuarioViewModel.Usuarios">
+            <inheritdoc cref="F:InspiraPlayApp.ViewModels.UsuarioViewModel.usuarios"/>
+        </member>
+        <member name="P:InspiraPlayApp.ViewModels.UsuarioViewModel.UsuarioSelecionado">
+            <inheritdoc cref="F:InspiraPlayApp.ViewModels.UsuarioViewModel.usuarioSelecionado"/>
+        </member>
+        <member name="P:InspiraPlayApp.ViewModels.UsuarioViewModel.NovoUsuario">
+            <inheritdoc cref="F:InspiraPlayApp.ViewModels.UsuarioViewModel.novoUsuario"/>
+        </member>
+        <member name="P:InspiraPlayApp.ViewModels.UsuarioViewModel.IsLoading">
+            <inheritdoc cref="F:InspiraPlayApp.ViewModels.UsuarioViewModel.isLoading"/>
+        </member>
+        <member name="P:InspiraPlayApp.ViewModels.UsuarioViewModel.MensagemStatus">
+            <inheritdoc cref="F:InspiraPlayApp.ViewModels.UsuarioViewModel.mensagemStatus"/>
+        </member>
+        <member name="F:InspiraPlayApp.ViewModels.UsuarioViewModel.carregarUsuariosCommand">
+            <summary>The backing field for <see cref="P:InspiraPlayApp.ViewModels.UsuarioViewModel.CarregarUsuariosCommand"/>.</summary>
+        </member>
+        <member name="P:InspiraPlayApp.ViewModels.UsuarioViewModel.CarregarUsuariosCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:InspiraPlayApp.ViewModels.UsuarioViewModel.CarregarUsuarios"/>.</summary>
+        </member>
+        <member name="F:InspiraPlayApp.ViewModels.UsuarioViewModel.salvarUsuarioCommand">
+            <summary>The backing field for <see cref="P:InspiraPlayApp.ViewModels.UsuarioViewModel.SalvarUsuarioCommand"/>.</summary>
+        </member>
+        <member name="P:InspiraPlayApp.ViewModels.UsuarioViewModel.SalvarUsuarioCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:InspiraPlayApp.ViewModels.UsuarioViewModel.SalvarUsuario"/>.</summary>
+        </member>
+        <member name="F:InspiraPlayApp.ViewModels.UsuarioViewModel.excluirUsuarioCommand">
+            <summary>The backing field for <see cref="P:InspiraPlayApp.ViewModels.UsuarioViewModel.ExcluirUsuarioCommand"/>.</summary>
+        </member>
+        <member name="P:InspiraPlayApp.ViewModels.UsuarioViewModel.ExcluirUsuarioCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand`1"/> instance wrapping <see cref="M:InspiraPlayApp.ViewModels.UsuarioViewModel.ExcluirUsuario(InspiraPlayApp.Models.Usuario)"/>.</summary>
+        </member>
+        <member name="F:InspiraPlayApp.ViewModels.UsuarioViewModel.editarUsuarioCommand">
+            <summary>The backing field for <see cref="P:InspiraPlayApp.ViewModels.UsuarioViewModel.EditarUsuarioCommand"/>.</summary>
+        </member>
+        <member name="P:InspiraPlayApp.ViewModels.UsuarioViewModel.EditarUsuarioCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand`1"/> instance wrapping <see cref="M:InspiraPlayApp.ViewModels.UsuarioViewModel.EditarUsuario(InspiraPlayApp.Models.Usuario)"/>.</summary>
+        </member>
+        <member name="F:InspiraPlayApp.ViewModels.UsuarioViewModel.limparFormularioCommand">
+            <summary>The backing field for <see cref="P:InspiraPlayApp.ViewModels.UsuarioViewModel.LimparFormularioCommand"/>.</summary>
+        </member>
+        <member name="P:InspiraPlayApp.ViewModels.UsuarioViewModel.LimparFormularioCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:InspiraPlayApp.ViewModels.UsuarioViewModel.LimparFormulario"/>.</summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Categorias">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Categorias" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.CategoriaSelecionada">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "CategoriaSelecionada" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.NovaCategoria">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "NovaCategoria" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsLoading">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsLoading" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.MensagemStatus">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "MensagemStatus" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Usuarios">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Usuarios" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.UsuarioSelecionado">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "UsuarioSelecionado" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.NovoUsuario">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "NovoUsuario" generated properties.</summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Categorias">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Categorias" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.CategoriaSelecionada">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "CategoriaSelecionada" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.NovaCategoria">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "NovaCategoria" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsLoading">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsLoading" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.MensagemStatus">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "MensagemStatus" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Usuarios">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Usuarios" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.UsuarioSelecionado">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "UsuarioSelecionado" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.NovoUsuario">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "NovoUsuario" generated properties.</summary>
+        </member>
+    </members>
+</doc>

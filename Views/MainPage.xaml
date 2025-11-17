@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="InspiraPlayApp.Views.MainPage"
+             Title="Inspira Play">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+            
+            <!-- Header -->
+            <Frame BackgroundColor="#2196F3" CornerRadius="10" Padding="20">
+                <StackLayout>
+                    <Label Text="Inspira Play"
+                           FontSize="32"
+                           FontAttributes="Bold"
+                           TextColor="White"
+                           HorizontalOptions="Center" />
+                    <Label Text="Sistema de Gerenciamento de Conteúdo"
+                           FontSize="16"
+                           TextColor="White"
+                           HorizontalOptions="Center" />
+                </StackLayout>
+            </Frame>
+
+            <!-- Menu Cards -->
+            <Grid RowDefinitions="Auto,Auto" ColumnDefinitions="*,*" RowSpacing="15" ColumnSpacing="15">
+                
+                <!-- Usuários Card -->
+                <Frame Grid.Row="0" Grid.Column="0" BackgroundColor="#4CAF50" CornerRadius="10" Padding="0">
+                    <Button Text="👤&#x0A;Usuários"
+                            FontSize="16"
+                            TextColor="White"
+                            BackgroundColor="Transparent"
+                            HeightRequest="120"
+                            Clicked="OnUsuariosClicked" />
+                </Frame>
+
+                <!-- Categorias Card -->
+                <Frame Grid.Row="0" Grid.Column="1" BackgroundColor="#FF9800" CornerRadius="10" Padding="0">
+                    <Button Text="📁&#x0A;Categorias"
+                            FontSize="16"
+                            TextColor="White"
+                            BackgroundColor="Transparent"
+                            HeightRequest="120"
+                            Clicked="OnCategoriasClicked" />
+                </Frame>
+
+                <!-- Conteúdos Card -->
+                <Frame Grid.Row="1" Grid.Column="0" BackgroundColor="#9C27B0" CornerRadius="10" Padding="0">
+                    <Button Text="📄&#x0A;Conteúdos"
+                            FontSize="16"
+                            TextColor="White"
+                            BackgroundColor="Transparent"
+                            HeightRequest="120"
+                            Clicked="OnConteudosClicked" />
+                </Frame>
+
+                <!-- Playlists Card -->
+                <Frame Grid.Row="1" Grid.Column="1" BackgroundColor="#F44336" CornerRadius="10" Padding="0">
+                    <Button Text="🎵&#x0A;Playlists"
+                            FontSize="16"
+                            TextColor="White"
+                            BackgroundColor="Transparent"
+                            HeightRequest="120"
+                            Clicked="OnPlaylistsClicked" />
+                </Frame>
+
+            </Grid>
+
+            <!-- Info -->
+            <Label Text="Selecione uma opção acima para gerenciar os dados do sistema"
+                   FontSize="14"
+                   TextColor="Gray"
+                   HorizontalOptions="Center"
+                   Margin="0,20,0,0" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

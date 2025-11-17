@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="InspiraPlayApp.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:InspiraPlayApp.Views"
+    Shell.FlyoutBehavior="Flyout"
+    Title="Inspira Play">
+
+    <Shell.FlyoutHeader>
+        <Grid BackgroundColor="#2196F3" HeightRequest="200">
+            <Label Text="Inspira Play"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   TextColor="White"
+                   HorizontalOptions="Center"
+                   VerticalOptions="Center" />
+        </Grid>
+    </Shell.FlyoutHeader>
+
+    <FlyoutItem Title="Home" Icon="home.png">
+        <ShellContent Route="home" ContentTemplate="{DataTemplate local:MainPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Usuários" Icon="user.png">
+        <ShellContent Route="usuarios" ContentTemplate="{DataTemplate local:UsuariosPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Categorias" Icon="category.png">
+        <ShellContent Route="categorias" ContentTemplate="{DataTemplate local:CategoriasPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Conteúdos" Icon="content.png">
+        <ShellContent Route="conteudos" ContentTemplate="{DataTemplate local:ConteudosPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Playlists" Icon="playlist.png">
+        <ShellContent Route="playlists" ContentTemplate="{DataTemplate local:PlaylistsPage}" />
+    </FlyoutItem>
+
+</Shell>
