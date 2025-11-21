@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("InspiraPlayApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+2399413477f3bab06d59b1de2cf6646a217cd917")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+9433f798159d4f572cbb7de6f58db7e60db2a426")]
 [assembly: System.Reflection.AssemblyProductAttribute("InspiraPlayApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("InspiraPlayApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
